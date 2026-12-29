@@ -1,6 +1,31 @@
 {
-  "fetched": "2026-12-29T07:06:09.761Z",
+  "fetched": "2026-12-29T17:15:37.479Z",
   "items": [
+    {
+      "id": "ig-17902508706412361",
+      "source": "instagram",
+      "title": "⚽🤖 Armar, programar y salir a la cancha.",
+      "summary": "En estas imágenes vemos Robot Soccer, un robot futbolista educativo: su chasis impreso en 3D con pala para empujar la pelota, la placa Wemos D1 R32 (ESP32), el driver L298N, dos motores, las pilas y el esquema que…",
+      "body": "⚽🤖 Armar, programar y salir a la cancha.\n\nEn estas imágenes vemos Robot Soccer, un robot futbolista educativo: su chasis impreso en 3D con pala para empujar la pelota, la placa Wemos D1 R32 (ESP32), el driver L298N, dos motores, las pilas y el esquema que muestra dónde va cada parte. Se completa con una app web que guía el armado y permite programarlo con bloques y manejarlo.\n\n¿Por qué usarlo en la educación? Porque convierte conceptos abstractos en algo que se toca y se mueve. El estudiante diseña, conecta, programa, prueba y corrige, integrando electrónica, programación e impresión 3D mientras desarrolla pensamiento computacional y trabajo en equipo.\n\n🔗 marquez315.github.io/robot-soccer-robotica-educativa\n📲 @didactica_aumentada3.0\n\n#RobóticaEducativa #RobotSoccer #ESP32 #ProgramaciónPorBloques #DocentesArgentinos",
+      "date": "2026-12-29T07:07:07+0000",
+      "images": [
+        "img/ig/17925038982540105.jpg",
+        "img/ig/18112799219640257.jpg",
+        "img/ig/18165222082510683.jpg",
+        "img/ig/18163887403508121.jpg",
+        "img/ig/18202743778350029.jpg",
+        "img/ig/18405925939164941.jpg",
+        "img/ig/18091536491324433.jpg"
+      ],
+      "url": "https://www.instagram.com/p/DhhgNkgllCv/",
+      "tags": [
+        "RobóticaEducativa",
+        "RobotSoccer",
+        "ESP32",
+        "ProgramaciónPorBloques",
+        "DocentesArgentinos"
+      ]
+    },
     {
       "id": "ig-18121414441822898",
       "source": "instagram",
